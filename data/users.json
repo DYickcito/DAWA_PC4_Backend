@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u1",
+    "name": "Administrador Sistema",
+    "email": "admin@helpdesk.com",
+    "passwordHash": "$2a$10$BvdewMknEftWFoIoSJ2upeJ2VK0tQpeqp0ddACVlUUU6/34z8tQ8O",
+    "role": "admin"
+  },
+  {
+    "id": "u2",
+    "name": "Soporte Técnico 1",
+    "email": "soporte@helpdesk.com",
+    "passwordHash": "$2a$10$wyc5Y.W5La47gY8IIcTZBuGlaNs3lAX2e8/Q4tMrPCmhjxF8ctrVW",
+    "role": "soporte"
+  },
+  {
+    "id": "u3",
+    "name": "Cliente Demo",
+    "email": "cliente@helpdesk.com",
+    "passwordHash": "$2a$10$ca2gEOQIB5SWrn6tMIjkaukRWrMGXZUw1ZGXZIHp0tNkgCOvVOEue",
+    "role": "cliente"
+  },
+  {
+    "id": "u_mr4fl53dl64f3",
+    "name": "José Flores",
+    "email": "cliente@gmail.com",
+    "passwordHash": "$2a$10$np2TOUMa9X0EVVUhcdJGMOS3Y7MFwOmf.1bQlMkeGC1.U48AVdVHa",
+    "role": "cliente"
+  }
+]
